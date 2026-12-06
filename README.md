@@ -6,7 +6,8 @@
 * **Autores:** Nicolás Sánchez Castelo y Gabriel Lionel Ccama Rodas
 * **Número de reto:** Proyecto 12 (*Ojo Clínico*)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/[USUARIO]/[REPO]/blob/main/Proyecto12_OjoClinico.ipynb)
+* **Enlace al notebook en colab:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/[USUARIO]/[REPO]/blob/main/Proyecto12_OjoClinico.ipynb)
+* **Enlace a la carpeta de onedrive:** https://upm365-my.sharepoint.com/:f:/g/personal/nicolas_sanchezc_alumnos_upm_es/IgC9wQh0jRYfRI1Y1g_2JyW4AbjlZ1_iWKXYOVNNSEu0yWM?e=cdPKaZ
 
 ---
 
