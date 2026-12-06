@@ -37,7 +37,7 @@ En este proyecto abordamos la clasificación y recuperación por similitud de c�
 
 ### Bloque A: Comparativa de Representaciones y Clasificadores
 
-| Espacio de Características | Dimensión | kNN ($k=21$) Accuracy | kNN Macro-F1 | SVM RBF ($C=10$) Accuracy | SVM RBF Macro-F1 |
+| Espacio de Características | Dimensión | kNN (k=21) Accuracy | kNN Macro-F1 | SVM RBF (C=10) Accuracy | SVM RBF Macro-F1 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | 1. Clásico: Forma / Morfología | 5D | 60.15 % | 55.07 % | 62.85 % | 58.16 % |
 | 2. Clásico: Color y Momentos | 30D | **84.20 %** | **81.76 %** | 92.35 % | 91.41 % |
