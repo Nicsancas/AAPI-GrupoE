@@ -7,7 +7,7 @@
 * **Número de reto:** Proyecto 12 (*Ojo Clínico*)
 
 * **Enlace al notebook en colab:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicsancas/AAPI-GrupoE/blob/main/Proyecto12_OjoClinico.ipynb)
-* **Enlace al vídeo de la demo:** https://upm365-my.sharepoint.com/:v:/g/personal/nicolas_sanchezc_alumnos_upm_es/IQDz5fA0CLYOQKDhy1L2pYAOAQNe00KTmwR4JDGD82IUWyQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MtuWzW
+* **Enlace al vídeo de demostración:** [Ver vídeo de la demo en OneDrive](https://upm365-my.sharepoint.com/:v:/g/personal/nicolas_sanchezc_alumnos_upm_es/IQDz5fA0CLYOQKDhy1L2pYAOAQNe00KTmwR4JDGD82IUWyQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1cines3MiLCJyZWZlcnJhbEFwcFBsYXRmb3JtIjoiV2ViIiwicmVmZXJyYWxNb2RlIjoidmlldyIsInJlZmVycmFsVmlldyI6Ik15RmlsZXNMaW5rQ29weSJ9fQ&e=MtuWzW)
 
 ---
 
