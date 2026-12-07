@@ -75,6 +75,6 @@ En este proyecto abordamos la clasificación y recuperación por similitud de c�
 
 ```text
 ├── Proyecto12_OjoClinico.ipynb   # Cuaderno principal ejecutable de principio a fin con salidas guardadas
-├── Proyecto12_OjoClinico-Definitivo.pdf     # Diapositivas de la presentación en PDF
+├── Proyecto12_OjoClinico.pdf     # Diapositivas de la presentación en PDF
 ├── requirements.txt              # Dependencias de Python necesarias
 └── README.md                     # Documentación del proyecto y resultados
